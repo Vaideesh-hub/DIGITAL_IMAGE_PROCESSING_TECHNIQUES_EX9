@@ -3,8 +3,8 @@
 
 
 # DEVELOPED BY:
-## Name: Karnam Pareesh Naidu
-## REg.No: 212225230129
+## Name: Vaideeshwaran G
+## REg.No: 212225240178
 ## Date:04-12-2026
 ## Aim
 To implement and study basic morphological operations, namely **Erosion and Dilation**, on a grayscale image using OpenCV and NumPy.
